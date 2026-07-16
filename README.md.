@@ -1,0 +1,9 @@
+# Homework 1
+
+## Task
+
+- За допомогою prompt запитати ім'я користувача.
+
+- За допомогою alert вивести "Hello, John! How are you?", де John — введене користувачем ім'я.
+
+- Використовувати: prompt, const, let, "use strict".
